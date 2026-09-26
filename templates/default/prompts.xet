@@ -50,7 +50,7 @@
 	</et2-template>
 	<et2-template  id="aitools.prompts.header" template="" lang="" group="0" version="19.1.001">
 		<et2-toolbar  id="toolbar">
-			<et2-button-icon  statustext="Add" image="add" id="add" slot="prefix" noSubmit="true" onclick="egw(window).openPopup(egw::link('/index.php','menuaction=aitools.EGroupware\\AiTools\\Admin.edit'),'640','480','_blank','example',null,true); return false;"></et2-button-icon>
+			<et2-button-icon  statustext="Add" image="add" id="add" slot="prefix" noSubmit="true" onclick="egw(window).openPopup(egw::link('/index.php','menuaction=aitools.EGroupware\\AiTools\\Admin.edit'),'640','710','_blank','example',null,true); return false;"></et2-button-icon>
 			<et2-template  template="api.search-button" slot="prefix"></et2-template>
 			<et2-select-app  id="apps" emptyLabel="All applications" onchange="app.aitools.changeNmFilter"/>
 			<et2-select-account  id="account_id" emptyLabel="All accounts" onchange="app.aitools.changeNmFilter"/>
