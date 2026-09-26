@@ -1,14 +1,20 @@
 active until %1	aitools	de	Aktiv bis %1
 ai service configuration	aitools	de	KI Service-Konfiguration
 aitools	common	de	KI-Tools
+answer: %1	aitools	de	Antwort: %1
+configuration	aitools	de	Konfiguration
+connection failed	aitools	de	Verbindung fehlgeschlagen
 connection failed: %1	aitools	de	Verbindung fehlgeschlagen: %1
+connection ok	aitools	de	Verbindung OK
 context-menu	aitools	de	Kontextmenü
+copy debug information	aitools	de	Debug-Informationen kopieren
 could not open the inbox	aitools	de	Der Posteingang konnte nicht geöffnet werden
 create a contact from the signature	common	de	Lege aus der Signatur einen Kontakt an
 customize prompts	admin	de	Prompts anpassen
 deepl.com configuration	aitools	de	DeepL.com - Konfiguration
 delete this prompt(s)	aitools	de	Diese(n) Prompt(s) löschen
 do you really want to delete this prompt?	aitools	de	Wollen Sie diesen Prompt wirklich löschen?
+empty answer, finish reason: %1	aitools	de	Leere Antwort, Abbruchgrund: %1
 entry added	aitools	de	Eintrag hinzugefügt.
 entry deleted	aitools	de	Eintrag gelöscht.
 entry updated	aitools	de	Eintrag aktualisiert.
@@ -32,6 +38,7 @@ make more casual	aitools	de	Lockerer formulieren
 make more formal	aitools	de	Formeller formulieren
 maximum number of tokens	aitools	de	Maximale Anzahl von Tokens
 meeting follow-up	aitools	de	Nachbereitung des Meetings
+model %1 found (%2 models)	aitools	de	Modell %1 gefunden (%2 Modelle)
 new account	aitools	de	Neues Konto
 new mail	aitools	de	Neue E-Mail
 not available, only polling: %1	aitools	de	Nicht verfügbar, es wird nur abgefragt: %1
@@ -52,7 +59,12 @@ select a mail account for the trigger	aitools	de	E-Mail-Konto für den Trigger w
 service user running the prompt, tools called by the prompt act with the rights of this user	aitools	de	Dienstbenutzer, der den Prompt ausführt, vom Prompt aufgerufene Tools handeln mit den Rechten dieses Benutzers
 settings for the trigger 'new mail': the prompt runs once for every new mail of the folder, the mailbox is checked every 5 minutes.	aitools	de	Einstellungen für den Trigger 'Neue E-Mail': der Prompt läuft einmal für jede neue E-Mail des Ordners, das Postfach wird alle 5 Minuten geprüft.
 summarize text	aitools	de	Text zusammenfassen
+test connection	aitools	de	Verbindung testen
+testing connection, this can take up to the configured timeout ...	aitools	de	Teste die Verbindung, das kann bis zum eingestellten Timeout dauern ...
+tests the values above, also before they are saved.	aitools	de	Testet die obigen Werte, auch bevor sie gespeichert sind.
 thank you note	aitools	de	Dankschreiben
+the api url must be a http:// or https:// url!	aitools	de	Die API-URL muss eine http://- oder https://-URL sein!
+the api url must not contain a user, password, query or fragment!	aitools	de	Die API-URL darf keinen Benutzer, kein Passwort, keine Query und kein Fragment enthalten!
 this id is already in use!	aitools	de	Diese ID ist Bereits in Benutzung!
 this user has no access to the ai tools app.	aitools	de	Dieser Benutzer hat keinen Zugriff auf die AI-Tools-Anwendung.
 tools	aitools	de	Werkzeuge
